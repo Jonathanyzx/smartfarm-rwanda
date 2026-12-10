@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartFarm Rwanda - Farm Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>SmartFarm Rwanda</h1>
+    <p>Manage your farm activities easily</p>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="crops.html" aria-current="page">Crops</a>
+        <a href="activities.html">Activities</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+
+    <main>
+        <section>
+            <h2>Add a New Crop</h2>
+
+            <form id="cropForm">
+                <label for="cropName">Crop Name:</label>
+                <input type="text" id="cropName" required>
+
+                <label for="plantingDate">Planting Date:</label>
+                <input type="date" id="plantingDate" required>
+
+                <button type="submit">Add Crop</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>My Crops</h2>
+            <ul id="cropList">
+                <li>No crops added yet.</li>
+            </ul>
+        </section>
+    </main>
+ <script src="script.js"></script>
+</body>
+</html>

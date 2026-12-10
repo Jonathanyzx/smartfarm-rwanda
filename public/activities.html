@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farm Activities - SmartFarm Rwanda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>SmartFarm Rwanda</h1>
+    <p>Manage Your Farm Activities</p>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="crops.html">Crops</a>
+        <a href="activities.html" aria-current="page">Activities</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+    <main>
+        <section>
+            <h2>Record Farm Activity</h2>
+
+            <form id="activityForm">
+                <label for="activityName">Activity Name:</label>
+                <select id="activityName" required>
+                    <option value="">Select Activity</option>
+                    <option value="Watering">Watering</option>
+                    <option value="Fertilizing">Fertilizing</option>
+                    <option value="Weeding">Weeding</option>
+                    <option value="Harvesting">Harvesting</option>
+                </select>
+
+                <label for="activityDate">Activity Date:</label>
+                <input type="date" id="activityDate" required>
+
+                <button type="submit">Save Activity</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>My Farm Activities</h2>
+            <ul id="activityList">
+                <li>No activities recorded yet.</li>
+            </ul>
+        </section>
+    </main>
+<script src="activities.js"></script>
+</body>
+</html>

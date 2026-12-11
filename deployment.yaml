@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: smartfarm-deployment
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: smartfarm
+  template:
+    metadata:
+      labels:
+        app: smartfarm
+    spec:
+      containers:
+        - name: smartfarm-container
+          image: smartfarm-rwanda:1.0
+          imagePullPolicy: Never
+          env:
+            - name: PORT
+              value: "3001"
+          ports:
+            - containerPort: 3001

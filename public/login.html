@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#12372a">
+    <title>Sign in | SmartFarm Rwanda</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="auth.js" defer></script>
+</head>
+<body class="auth-page">
+    <main class="auth-layout">
+        <section class="auth-visual" aria-label="SmartFarm Rwanda">
+            <a class="brand auth-brand" href="login.html">
+                <span class="brand-mark">SF</span>
+                <span><strong>SmartFarm</strong><span>Rwanda</span></span>
+            </a>
+            <div class="auth-visual-copy">
+                <span class="eyebrow">GROW WITH CONFIDENCE</span>
+                <h1>Your farm,<br>in good hands.</h1>
+                <p>Keep your crops and daily farm work organized, all in one place.</p>
+            </div>
+            <div class="field-art" aria-hidden="true">
+                <span class="field-sun"></span>
+                <span class="field-hill hill-one"></span>
+                <span class="field-hill hill-two"></span>
+                <span class="field-row row-one"></span>
+                <span class="field-row row-two"></span>
+                <span class="field-row row-three"></span>
+                <span class="field-row row-four"></span>
+            </div>
+            <p class="auth-visual-footer">Smart farming starts with a simple record.</p>
+        </section>
+
+        <section class="auth-panel">
+            <div class="auth-mobile-brand">
+                <span class="brand-mark">SF</span>
+                <strong>SmartFarm Rwanda</strong>
+            </div>
+            <div class="auth-form-wrap">
+                <span class="auth-kicker">WELCOME BACK</span>
+                <h2>Sign in to your farm</h2>
+                <p class="auth-description">Enter your account details to continue.</p>
+                <form id="authForm" data-mode="login">
+                    <div class="field">
+                        <label for="email">Email address</label>
+                        <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+                    </div>
+                    <div class="field">
+                        <label for="password">Password</label>
+                        <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+                    </div>
+                    <p class="auth-message" id="authMessage" role="alert" aria-live="polite"></p>
+                    <button class="auth-submit" type="submit">Sign in <span aria-hidden="true">→</span></button>
+                </form>
+                <p class="auth-switch">New to SmartFarm? <a href="signup.html">Create an account</a></p>
+                <p class="auth-legal">By continuing, you agree to use SmartFarm responsibly to manage your farm records.</p>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

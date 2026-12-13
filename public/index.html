@@ -9,53 +9,73 @@
 </head>
 
 <body>
+<div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+        <a class="brand" href="index.html" aria-label="SmartFarm Rwanda home">
+            <span class="brand-mark">SF</span>
+            <span><strong>SmartFarm</strong><span>Rwanda</span></span>
+        </a>
+        <nav class="nav-links" aria-label="Primary navigation">
+            <a href="index.html" aria-current="page"><span class="nav-icon">⌂</span>Overview</a>
+            <a href="crops.html"><span class="nav-icon">♧</span>Crops</a>
+            <a href="activities.html"><span class="nav-icon">✓</span>Activities</a>
+            <a href="about.html"><span class="nav-icon">i</span>About</a>
+        </nav>
+        <p class="sidebar-footer">Smart farm management<br>for Rwanda</p>
+    </aside>
 
-<header>
-    <h1>SmartFarm Rwanda</h1>
-    <p>Welcome to Your Farm Management System</p>
-
-    <nav>
-        <a href="index.html" aria-current="page">Home</a>
-        <a href="crops.html">Crops</a>
-        <a href="activities.html">Activities</a>
-        <a href="about.html">About</a>
-    </nav>
-</header>
-
-<main>
-    <section>
-        <h2>Welcome to SmartFarm Rwanda</h2>
-        <p>
-            Manage your crops and daily farm activities
-            using one simple application.
-        </p>
-    </section>
-
-    <section>
-        <h2>Farm Dashboard</h2>
-
-        <div class="dashboard-cards">
-            <div class="dashboard-card">
-                <h3>Crop Management</h3>
-                <p>Register, view and manage your planted crops.</p>
-                <a href="crops.html">Manage Crops</a>
-            </div>
-
-            <div class="dashboard-card">
-                <h3>Farm Activities</h3>
-                <p>Record watering, fertilizing, weeding and harvesting.</p>
-                <a href="activities.html">Manage Activities</a>
-            </div>
-
-            <div class="dashboard-card">
-                <h3>About SmartFarm</h3>
-                <p>Learn about our application and its mission.</p>
-                <a href="about.html">Learn More</a>
-            </div>
+    <header class="topbar">
+        <div class="topbar-left">
+            <button class="menu-button" id="menuButton" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+            <h1>Farm overview</h1>
         </div>
-    </section>
-</main>
+        <div class="topbar-actions"><p class="today" id="today"></p><button class="logout-button" id="logoutButton" type="button">Sign out</button></div>
+    </header>
 
+    <main>
+        <div class="page-heading">
+            <div>
+                <h2>Good morning, farmer</h2>
+                <p>Here is a quick look at your farm records.</p>
+            </div>
+            <a class="primary-link" href="crops.html">+ Add a crop</a>
+        </div>
 
+        <section class="stats-grid" aria-label="Farm summary">
+            <article class="stat-card">
+                <span class="stat-icon">♧</span>
+                <div><span>Registered crops</span><strong id="cropCount">—</strong></div>
+            </article>
+            <article class="stat-card">
+                <span class="stat-icon">✓</span>
+                <div><span>Farm activities</span><strong id="activityCount">—</strong></div>
+            </article>
+            <article class="stat-card">
+                <span class="stat-icon">◷</span>
+                <div><span>Latest activity</span><strong id="latestActivity">—</strong></div>
+            </article>
+        </section>
+
+        <div class="dashboard-grid">
+            <section class="panel">
+                <div class="panel-header">
+                    <h2>Recent crops</h2>
+                    <a href="crops.html">View all</a>
+                </div>
+                <ul class="record-list" id="recentCrops"><li class="empty-state">Loading crops…</li></ul>
+            </section>
+
+            <aside class="panel">
+                <div class="panel-header"><h2>Quick actions</h2></div>
+                <div class="quick-actions">
+                    <a class="quick-action" href="crops.html"><span>♧</span><div><strong>Register crop</strong><small>Add planting details</small></div></a>
+                    <a class="quick-action" href="activities.html"><span>✓</span><div><strong>Record activity</strong><small>Log farm work</small></div></a>
+                    <a class="quick-action" href="about.html"><span>i</span><div><strong>About SmartFarm</strong><small>Learn about the mission</small></div></a>
+                </div>
+            </aside>
+        </div>
+    </main>
+</div>
+<script src="script.js"></script>
 </body>
 </html>

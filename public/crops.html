@@ -9,42 +9,41 @@
 </head>
 
 <body>
-
-<header>
-    <h1>SmartFarm Rwanda</h1>
-    <p>Manage your farm activities easily</p>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="crops.html" aria-current="page">Crops</a>
-        <a href="activities.html">Activities</a>
-        <a href="about.html">About</a>
-    </nav>
-</header>
-
-
+<div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+        <a class="brand" href="index.html"><span class="brand-mark">SF</span><span><strong>SmartFarm</strong><span>Rwanda</span></span></a>
+        <nav class="nav-links" aria-label="Primary navigation">
+            <a href="index.html"><span class="nav-icon">⌂</span>Overview</a>
+            <a href="crops.html" aria-current="page"><span class="nav-icon">♧</span>Crops</a>
+            <a href="activities.html"><span class="nav-icon">✓</span>Activities</a>
+            <a href="about.html"><span class="nav-icon">i</span>About</a>
+        </nav>
+        <p class="sidebar-footer">Smart farm management<br>for Rwanda</p>
+    </aside>
+    <header class="topbar">
+        <div class="topbar-left"><button class="menu-button" id="menuButton" type="button" aria-label="Open menu" aria-expanded="false">☰</button><h1>Crops</h1></div>
+        <div class="topbar-actions"><p class="today" id="today"></p><button class="logout-button" id="logoutButton" type="button">Sign out</button></div>
+    </header>
     <main>
-        <section>
-            <h2>Add a New Crop</h2>
-
-            <form id="cropForm">
-                <label for="cropName">Crop Name:</label>
-                <input type="text" id="cropName" required>
-
-                <label for="plantingDate">Planting Date:</label>
-                <input type="date" id="plantingDate" required>
-
-                <button type="submit">Add Crop</button>
-            </form>
-        </section>
-
-        <section>
-            <h2>My Crops</h2>
-            <ul id="cropList">
-                <li>No crops added yet.</li>
-            </ul>
+        <div class="page-heading"><div><h2>Crop register</h2><p>Keep every planting record organized in one place.</p></div></div>
+        <div class="form-grid">
+            <section class="panel">
+                <div class="panel-header"><h2>Add a new crop</h2></div>
+                <form id="cropForm">
+                    <div class="field"><label for="cropName">Crop name</label><input type="text" id="cropName" placeholder="e.g. Maize" maxlength="100" required></div>
+                    <div class="field"><label for="plantingDate">Planting date</label><input type="date" id="plantingDate" required></div>
+                    <div class="form-actions"><button class="primary-button" type="submit">Add crop</button></div>
+                </form>
+            </section>
+            <aside class="panel info-panel"><h2>Good to know</h2><p>Add the date the crop was first planted. You can remove any crop record at any time.</p></aside>
+        </div>
+        <section class="panel" style="margin-top:22px">
+            <div class="panel-header"><h2>My crops</h2></div>
+            <ul class="record-list" id="cropList"><li class="empty-state">Loading crops…</li></ul>
         </section>
     </main>
- <script src="script.js"></script>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
 </body>
 </html>
